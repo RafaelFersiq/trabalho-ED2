@@ -1,0 +1,8 @@
+/target
+/docs/estudo
+GEMINI.md
+*.zip
+**/*.rs.bk
+*.swp
+*~
+.DS_Store
